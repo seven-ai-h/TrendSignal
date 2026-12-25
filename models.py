@@ -50,16 +50,20 @@ class LSTMNet(nn.Module):
 
 
 class LSTM:
-    def fit(self, X, y, epochs=15, batch_size=128):
-        torch.manual_seed(42)
+    def __init__(self, hidden=32, epochs=15, batch_size=128, seed=42):
+        self.hidden, self.epochs = hidden, epochs
+        self.batch_size, self.seed = batch_size, seed
+
+    def fit(self, X, y):
+        torch.manual_seed(self.seed)
         self.mean, self.std = y.mean(), y.std()
         X = torch.tensor(X, dtype=torch.float32)
         y = torch.tensor((y - self.mean) / self.std, dtype=torch.float32)
-        self.net = LSTMNet(X.shape[2])
+        self.net = LSTMNet(X.shape[2], self.hidden)
         optimizer = torch.optim.Adam(self.net.parameters(), lr=1e-3, weight_decay=1e-4)
         loss_fn = nn.SmoothL1Loss()  # less upset by extreme days than squared error
-        for _ in range(epochs):
-            for batch in torch.randperm(len(X)).split(batch_size):
+        for _ in range(self.epochs):
+            for batch in torch.randperm(len(X)).split(self.batch_size):
                 optimizer.zero_grad()
                 loss_fn(self.net(X[batch]), y[batch]).backward()
                 optimizer.step()
