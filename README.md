@@ -14,7 +14,7 @@ model clearly beat a simple baseline, and leaving the headlines out did not make
 | Baseline (average past return) | 49.2% | 46.0% to 52.7% | -0.09 | +1.8% |
 | LSTM | 51.5% | 49.3% to 53.8% | +0.06 | +15.8% |
 | Random Forest | 49.2% | 46.3% to 52.2% | +0.06 | -1.5% |
-| Support Vector | 49.4% | 46.9% to 51.7% | -0.01 | +5.3% |
+| Support Vector | 49.4% | 47.0% to 51.6% | -0.01 | +5.3% |
 
 [notebook.ipynb](notebook.ipynb) walks through every step with real output, including how these
 three models were chosen from eight candidates.
