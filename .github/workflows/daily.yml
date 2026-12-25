@@ -1,0 +1,38 @@
+# Runs the same Airflow job every day without needing a computer to stay on.
+# It does nothing until the DATABASE_URL secret is set in the repository settings.
+name: Daily run
+on:
+  schedule:
+    - cron: "17 12 * * 2-6"  # the morning after each weekday, before US markets open
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - name: Stop here if there is no database yet
+        if: env.DATABASE_URL == ''
+        run: echo "::notice::Set the DATABASE_URL secret to turn on the daily run."
+      - uses: actions/checkout@v4
+        if: env.DATABASE_URL != ''
+      - uses: actions/setup-python@v5
+        if: env.DATABASE_URL != ''
+        with: {python-version: "3.12"}
+      - name: Install
+        if: env.DATABASE_URL != ''
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "apache-airflow==3.4.1" -r requirements-pipeline.txt \
+            -c https://raw.githubusercontent.com/apache/airflow/constraints-3.4.1/constraints-3.12.txt
+      - name: Run the Airflow job once
+        if: env.DATABASE_URL != ''
+        run: |
+          airflow db migrate
+          airflow dags test trendsignal_daily

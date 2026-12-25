@@ -1,9 +1,8 @@
 venv/
+.venv/
 __pycache__/
-*.pyc
-*.db
-*.joblib
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
 .env
-*.egg-info/
-.vscode/
-.idea/
+*.log
