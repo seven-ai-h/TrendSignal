@@ -1,18 +1,6 @@
+# What the dashboard needs. The daily job needs requirements-pipeline.txt.
 streamlit
 pandas
 plotly
 sqlalchemy
-requests
-python-dotenv
-nltk
-schedule
-scikit-learn
-numpy
-joblib
-anthropic
-feedparser
-spacy
-vaderSentiment
-yfinance
-scipy
-torch
+psycopg2-binary

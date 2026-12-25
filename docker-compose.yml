@@ -1,0 +1,34 @@
+# Runs PostgreSQL and Airflow on your computer: docker compose up --build
+# Airflow: http://localhost:8080 (no login, reachable only from your computer)
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: trendsignal
+      POSTGRES_PASSWORD: trendsignal
+      POSTGRES_DB: trendsignal
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["postgres_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trendsignal"]
+      interval: 5s
+      retries: 10
+
+  airflow:
+    build: .
+    command: standalone
+    depends_on:
+      postgres: {condition: service_healthy}
+    environment:
+      # Set AIRFLOW_DATABASE_URL in .env to use a hosted database instead of the local one.
+      DATABASE_URL: ${AIRFLOW_DATABASE_URL:-postgresql://trendsignal:trendsignal@postgres:5432/trendsignal}
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/trendsignal/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["airflow_data:/opt/airflow"]
+
+volumes:
+  postgres_data:
+  airflow_data:

@@ -1,0 +1,101 @@
+ticker,created_at,sentiment,title,url
+AAPL,2026-12-24 15:58:39+00:00,0.6369,Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?,
+AAPL,2026-12-24 13:47:54+00:00,0.0000,Apple Issued Weather Forecasts in Japan Without a License,https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/
+AAPL,2026-12-24 09:43:39+00:00,0.0000,I sent a video to your iPhone lock screen (by chaining 3 hacks),https://blog.jacobstechtavern.com/p/videos-on-your-lock-screen
+AAPL,2026-12-24 04:19:28+00:00,0.7184,Running Linux on the Apple M6 Mac Mini Is Surprisingly Successful,https://www.phoronix.com/review/apple-m6-mac-mini-linux
+AAPL,2026-12-24 00:21:21+00:00,0.2500,WebXR and JoyCon on the Apple Vision Pro,https://uberhip.com/posts/2026-12-22-webxr-experiments-for-the-apple-vision-pro/
+AAPL,2026-12-23 23:47:29+00:00,0.0000,Skyfall – A computer-use agent running Gemma 4 on Apple's Neural Engine,https://skyfallmac.github.io/
+AAPL,2026-12-23 23:38:29+00:00,0.0000,"Anyroll, vintage cameras as working 3D objects over the iPhone camera",https://testflight.apple.com/join/bfpJ8c6R
+AAPL,2026-12-23 18:56:11+00:00,0.3400,"Apple appears to have ended iOS 26 security updates, forcing users toward iOS 27",https://macdailynews.com/2026/12/22/apple-appears-to-have-ended-ios-26-security-updates-forcing-older-devices-toward-ios-27/
+AAPL,2026-12-23 18:27:50+00:00,0.0000,Find the IR Code for Any TV with a Flipper Zero and Apple Watch,https://github.com/bcanata/flipper-smart-ir-remote
+AAPL,2026-12-23 16:03:35+00:00,-0.1779,Latest Apple OS patches fixes flaw actively being exploited by hackers,https://appleinsider.com/articles/26/12/22/latest-apple-os-patches-fixes-flaw-actively-being-exploited-by-hackers
+AMD,2026-12-24 15:42:51+00:00,0.0000,An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs,https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+AMD,2026-12-24 10:37:50+00:00,0.0000,Running CUDA Docker Images on an AMD Radeon GPU,https://github.com/sunxfancy/radeon-cuda-docker
+AMD,2026-12-23 20:33:27+00:00,0.5423,AI assistant helps uncover GCC optimizations for old AMD Bulldozer CPUs,https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches
+AMD,2026-12-23 00:22:22+00:00,0.0000,AMD EPYC 9006 SP8 Enters Production with a 50% Performance-per-Dollar Claim,https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar
+AMD,2026-12-20 03:36:13+00:00,0.0000,AMD's Venice SoC: Navigating the Data Canals,https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data
+AMD,2026-12-19 15:51:20+00:00,0.0000,AMD Sends in Last Minute Fixes and New Hardware Updates for Linux 7.5,https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU
+AMD,2026-12-19 09:34:26+00:00,0.5994,"With Zen 6, AMD remains the memory-level parallelism champion",https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/
+AMD,2026-12-18 23:42:11+00:00,0.0000,Unlock AMD's hardware performance with software,https://www.amd.com/en/developer/resources/technical-articles/2026/nextron-on-amd-instinct-gpu.html
+AMD,2026-12-17 00:36:22+00:00,0.4588,Keyhole –Rust inference engine for MoE larger than your GPU (AMD Optimized),https://github.com/iTroy0/Keyhole
+AMD,2026-12-16 17:50:34+00:00,0.0000,Instructions per cycle on AMD Zen 6,https://lemire.me/blog/2026/12/16/instructions-per-cycle-on-amd-zen-6/
+AMZN,2026-12-24 21:58:46+00:00,-0.5267,"Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/
+AMZN,2026-12-24 11:26:34+00:00,0.0000,"Paravion, pay-per-email marketing on Amazon SES, unlimited contacts",https://sendparavion.com/switch
+AMZN,2026-12-24 03:41:27+00:00,-0.0516,X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania,https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/
+AMZN,2026-12-23 19:49:08+00:00,-0.3400,Ow HN: TECHO5 – Alpine Linux Replaces Fire OS and Alexa on 15 Amazon Echos,https://github.com/HuskerMinion/techo5
+AMZN,2026-12-23 18:26:34+00:00,0.4404,With AI anyone can build the next Amazon and better,https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping
+AMZN,2026-12-23 16:14:08+00:00,0.4404,"Judge blocks NYC delivery driver protection law in win for Amazon, Uber",https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html
+AMZN,2026-12-23 14:05:47+00:00,-0.4404,Exploiting Activation Sparsity in Amazon Ergo,https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
+AMZN,2026-12-23 14:00:46+00:00,-0.2732,Amazon Uses AI to Rewrite Java in Rust and Cut Resource Usage,https://medium.com/code-systems/amazon-uses-ai-to-rewrite-java-in-rust-and-cut-resource-usage-609c43c70d99
+AMZN,2026-12-23 13:33:04+00:00,0.0000,Moving from AWS to Hetzner in three weeks,https://eaternity.org/insights/product-updates/how-we-moved-from-aws-to-hetzner-in-three-weeks/aws26
+AMZN,2026-12-23 12:37:37+00:00,0.0000,Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore,https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/
+BTC-USD,2026-12-24 15:13:59+00:00,0.3612,Anthropic: Notes on a design for a Bitcoin cryptography upgrade,https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade
+BTC-USD,2026-12-24 09:03:04+00:00,0.0000,Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA),https://github.com/Croasdell/btc-php-quantum-proof
+BTC-USD,2026-12-24 02:23:28+00:00,0.3612,Notes on a design for a Bitcoin cryptography upgrade,https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade
+BTC-USD,2026-12-23 00:35:21+00:00,0.2023,South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in,https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq
+BTC-USD,2026-12-21 04:59:50+00:00,0.0000,Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key,https://github.com/hatgit/hatxor
+BTC-USD,2026-12-19 06:03:49+00:00,0.0000,Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac),https://github.com/quantumkets385/btc-pq-antt
+BTC-USD,2026-12-18 15:51:48+00:00,-0.2732,Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone',https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone
+BTC-USD,2026-12-18 12:14:44+00:00,-0.4404,Bitcoin likely to remain subdued next year after a painful 2026,https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/
+BTC-USD,2026-12-16 17:42:49+00:00,0.0000,I built a Bitcoin checkout for my printable study planner,https://82efae99288e5c.app.lhr.life
+BTC-USD,2026-12-16 07:39:19+00:00,0.0000,Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts,https://goldfish.getalby.com/
+ETH-USD,2026-12-23 15:09:31+00:00,0.2500,Ethereum's plan to survive quantum computers favors its biggest ETH stakers,https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers
+ETH-USD,2026-12-23 13:45:43+00:00,0.0000,I decompiled all 81.4M Ethereum contracts: 52% lead to one token,https://evmole.com/every-ethereum-contract-decompiled
+ETH-USD,2026-12-18 11:38:58+00:00,-0.8390,Ethereum researchers found 'more devastating' attack on EC cryptography,https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926
+ETH-USD,2026-12-08 05:41:05+00:00,-0.3400,"Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning",https://thedefiant.io/newsletter/defi-daily/tornado-cash-users-pull-34-900-eth-after-ethereum-foundation-warning
+ETH-USD,2026-12-07 17:32:07+00:00,-0.1611,Buterin says cryptography behind Ethereum validators no longer comfortably safe,https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816
+ETH-USD,2026-12-07 16:29:52+00:00,-0.4215,Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals,https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941
+ETH-USD,2026-12-07 13:23:20+00:00,-0.5423,Assume it's cooked: Ethereum Foundation warns Tornado Cash cryptography broken,https://www.web3isgoinggreat.com/single/ethereum-foundation-bn254-warning
+ETH-USD,2026-12-06 22:33:02+00:00,-0.4404,"Ethereum Foundation: BN254 is weak, urges Tornado Cash users to withdraw funds",https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811
+ETH-USD,2026-12-06 18:24:08+00:00,-0.4767,Ethereum Foundation says that cryptography behind Tornado Cash considered broken,https://www.web3isgoinggreat.com/?id=ethereum-foundation-bn254-warning
+ETH-USD,2026-12-01 09:27:22+00:00,0.0000,On-chain E2E encrypted messaging on Ethereum,https://0xtalks.org/
+GOOGL,2026-12-24 17:54:17+00:00,0.2960,Google admits AI search is making 'far fewer people' visit websites,https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+GOOGL,2026-12-24 04:32:26+00:00,0.0000,Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's,https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks
+GOOGL,2026-12-24 01:24:15+00:00,0.6705,AI Profit Safety: Google Just Exposed OpenAI and Anthropic,https://www.youtube.com/watch?v=_Bk0_Dt6TPg
+GOOGL,2026-12-23 23:18:20+00:00,0.0000,How to self-host a web font from Google Fonts,https://blog.velocifyer.com/Posts/8%2CHow%20to%20self-host%20a%20font%20from%20Google%20Fonts%2C%20the%20easy%20way%2C%20via%20NPM/
+GOOGL,2026-12-23 22:37:54+00:00,0.5106,Google Custom Search is ending. Here is a free index you can build on,https://prieco.net/cse
+GOOGL,2026-12-23 21:04:37+00:00,-0.4588,California proposes $2.5M penalty on Waymo over transporting minors,https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/
+GOOGL,2026-12-23 17:23:12+00:00,0.4019,Smart TV Remote – Control Android TV and Google TV over Wi-Fi,https://play.google.com/store/apps/details?id=com.smarttvremote.wificast&hl=en_US
+GOOGL,2026-12-23 13:27:16+00:00,0.0000,Meta's Muse Video 2 overtakes Google as the highest scoring AI video model,https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40
+GOOGL,2026-12-23 13:09:27+00:00,0.0000,Is Google agentic coding catching up?,
+GOOGL,2026-12-23 12:37:14+00:00,0.0000,Using Google Procedural graphs for SRE incident management,https://github.com/polya20/opspg
+META,2026-12-24 10:20:59+00:00,0.0000,"Memclaw – a personal memory assistant in Telegram, WhatsApp or Slack",https://github.com/emanuilo/memclaw
+META,2026-12-24 06:40:16+00:00,0.0000,"YouTube, Instagram, FB blocker",https://apps.apple.com/us/app/youtube-instagram-fb-blocker/id6782716865
+META,2026-12-23 23:01:24+00:00,0.0000,Do You Need a Website If You Have a Facebook Page?,https://www.mobiflex.app/blog/do-you-need-a-website-if-you-have-a-facebook-page/
+META,2026-12-23 07:40:19+00:00,-0.6808,WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents,https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/
+META,2026-12-22 14:47:18+00:00,0.0000,"Landline – local Mac MCP hub for iMessage, WhatsApp, email, and calls",https://github.com/darkshadoww/landline
+META,2026-12-22 11:24:23+00:00,0.0000,BanterCop: A police report on who banters most in your WhatsApp group,https://bantercop.com
+META,2026-12-22 09:41:34+00:00,0.6486,Smart Ledger POS – Single-File Cloud POS and WhatsApp Credit Book,https://smart-ledger-pos.web.app
+META,2026-12-22 07:12:49+00:00,0.0000,My Instagram tech blog with over 60k followers was taken down by Meta,
+META,2026-12-20 20:13:41+00:00,0.0000,Meta's Muse will use AI conversations to inform ads on Facebook and Instagram,https://adage.com/technology/meta/aa-muse-data-advertising-policy/
+META,2026-12-20 14:36:55+00:00,0.0000,Chan Zuckerberg's Biohub went from disbelief to scientific discoveries,https://www.fastcompany.com/91659687/chan-zuckerberg-biohub
+MSFT,2026-12-24 19:35:16+00:00,0.4215,"Microsoft to bring native NVMe driver to Windows 11, improving SSD performance",https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders
+MSFT,2026-12-24 16:57:18+00:00,-0.4939,"Microsoft vulnerability affected Lithuanian Defence Ministry, military servers",https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers
+MSFT,2026-12-23 23:36:46+00:00,0.3400,Security testing tripped Azure during mid-December Microsoft outages,https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html
+MSFT,2026-12-23 07:44:01+00:00,0.0000,Microsoft's 1.4B Buildings,https://tech.marksblogg.com/ms-buildings-2026-11.html
+MSFT,2026-12-22 22:54:44+00:00,0.0000,"Microsoft Releases New LiteBox for Its Security-Focused, Open-Source OS",https://www.phoronix.com/news/Microsoft-LiteBox-0.2
+MSFT,2026-12-22 20:07:09+00:00,0.0000,Microsoft Edge will start prompting users to sync passwords with Copilot,https://www.techspot.com/news/115059-microsoft-edge-start-prompting-users-sync-passwords-copilot.html
+MSFT,2026-12-22 20:06:29+00:00,-0.4404,Microsoft CEO blasts AI labs for creating a cybersecurity crisis,https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+MSFT,2026-12-22 19:49:53+00:00,-0.2732,Azure Artifact Signing has blocked osquery OSS releases for 2 months,
+MSFT,2026-12-22 17:23:09+00:00,-0.4939,173k Stolen from Azure AI,https://www.reddit.com/r/AZURE/comments/1yr2saz/173000_euros_unauthorised_azure_ai_fraud_bill/
+MSFT,2026-12-22 16:19:04+00:00,0.7925,"Microsoft Windows XP ""Bliss"" Wallpaper for Windows 11, including a night version",https://www.windowslatest.com/2026/12/22/microsoft-just-remixed-windows-xps-bliss-for-windows-11-in-5k-including-a-night-version-with-stars-in-the-sky/
+NVDA,2026-12-24 22:32:10+00:00,-0.6249,Nvidia appoints interim crisis team for the next time something goes Huang,https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
+NVDA,2026-12-24 20:25:53+00:00,0.0000,Nvidia chips found in Iranian drones used against U.S. forces,https://coldwar2.org/report-nvidia-chips-found-in/
+NVDA,2026-12-24 15:33:41+00:00,-0.0258,Nvidia Credit Downgraded by S&P – AI Circular Financing in Trouble,https://www.youtube.com/watch?v=XZ5ThIH5C1A
+NVDA,2026-12-24 12:40:15+00:00,0.2023,"By 2029, some of China's top AI models will likely be trained without Nvidia",https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models
+NVDA,2026-12-24 11:47:22+00:00,-0.4404,"Singapore to charge Megaspeed, cloud firm at centre of Nvidia scandal",https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/
+NVDA,2026-12-24 11:33:09+00:00,0.0000,Jensen Huang says Nvidia will now be a frontier AI model company,https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+NVDA,2026-12-24 08:55:13+00:00,0.0000,CPU core vs. Nvidia Blackwell on 1M AI memories (0.42 ms),https://github.com/cachly-dev/memory-wall-benchmark
+NVDA,2026-12-24 05:44:26+00:00,-0.4588,Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia,https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade
+NVDA,2026-12-24 03:52:57+00:00,0.0000,Simplify GPU Programming with Nvidia CUDA Tile in Python,https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/
+NVDA,2026-12-24 00:49:37+00:00,0.1779,"Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+TSLA,2026-12-24 10:47:14+00:00,0.5448,"Autopilot Tesla Model 3 Tracked Crossing Truck and Never Braked, Killing Doctor",https://www.singletonschreiber.com/newsroom/pressreleases/tesla-autopilot-lawsuit-illinois-doctor-wrongful-death
+TSLA,2026-12-24 03:14:52+00:00,0.0000,Tesla delivers its first Cybercab to a private customer,https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+TSLA,2026-12-24 02:22:09+00:00,0.5106,Solar-powered Tesla V100 AI API – free reads while the sun is out,https://thelogygames.com/ai/
+TSLA,2026-12-22 19:29:08+00:00,-0.8979,Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks,https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/
+TSLA,2026-12-22 15:44:29+00:00,0.0000,Tesla spent 2026 quitting the car business,https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
+TSLA,2026-12-22 05:24:05+00:00,-0.1943,"Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/
+TSLA,2026-12-21 20:08:22+00:00,0.0000,Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial),https://github.com/AdamBoulton/tesla-owner-api
+TSLA,2026-12-20 23:30:39+00:00,0.4019,A PlainSite Special Feature: The Tesla Files,https://www.plainsite.org/news/tesla-files/
+TSLA,2026-12-19 23:45:28+00:00,0.0000,"A $29,990 Car You Don't Even Drive? Meet Tesla's First Cybercab Buyers",https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff
+TSLA,2026-12-17 17:21:04+00:00,0.0000,Debugging Tesla climate control with a $20 thermometer,https://novice.media/p/a-very-cool-car
